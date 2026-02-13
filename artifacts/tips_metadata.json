@@ -11,10 +11,63 @@
 				"type": "constructor"
 			},
 			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "walletAddress",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "percent",
+						"type": "uint256"
+					}
+				],
+				"name": "addWaitress",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
 				"inputs": [],
 				"name": "addtips",
 				"outputs": [],
 				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "viewWaitress",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "address payable",
+								"name": "walletAddress",
+								"type": "address"
+							},
+							{
+								"internalType": "string",
+								"name": "name",
+								"type": "string"
+							},
+							{
+								"internalType": "uint256",
+								"name": "percent",
+								"type": "uint256"
+							}
+						],
+						"internalType": "struct tips.Waitress[]",
+						"name": "",
+						"type": "tuple[]"
+					}
+				],
+				"stateMutability": "view",
 				"type": "function"
 			},
 			{
@@ -59,11 +112,11 @@
 	},
 	"sources": {
 		"Tipjar2.sol": {
-			"keccak256": "0x2fca33c0d3aef5b64e0bdef548d2706703fad750a01a9053ea40c0476fb82316",
+			"keccak256": "0xeb33c6a74a0cfd618576a940968703444d1dfb836ee6662f32480356bfccc907",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://821addda8540aa340171459e33c5e5e24f61053f79968946620b12af363a0f07",
-				"dweb:/ipfs/QmZJzxYshQ11DgK3Z3GxfxZMk7TGzqeWzcC44UxnpSbAvT"
+				"bzz-raw://9d4945724ddc0a122f93f6c2cea365c434c6a0c513ee75d7841260b348766932",
+				"dweb:/ipfs/QmYz7V5YfWkvGtfw3i9NtTYmowUWB9AtYkwT5KYXJf2Eyc"
 			]
 		}
 	},
